@@ -18,5 +18,5 @@ If you want to maintain that same identity or identities on a different device, 
 
 # How do i delete my Trsst account?
 
-As your identity is held and managed by the Trsst users themselves on as many devices as they wish to use the identity on, your identity is not stored on any Trsst servers nor is it owned or managed by them. You simply delete the corresponding identity from the device you wish to 'delete your account' on. 
+As the account is held and managed by each Trsst users themselves on as many devices as they wish to use the identity or identities on, your account is not stored on any Trsst servers nor is it owned or managed by Trsst or anyone else. You simply delete the corresponding identity or identities from the device you wish to 'delete your account' on. (Unsure yet if there is a facility to delete users/nicks as they are unique?)
 
