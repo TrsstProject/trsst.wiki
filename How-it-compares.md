@@ -1,5 +1,7 @@
 (should be a table) 
+
 "Big Guys"
+
 - Google+
 - Facebook
 - Twitter
@@ -7,6 +9,7 @@
 - Tumblr
 
 "Alternatives"
+
 - Friendica
 - Quitter
 - GNU Social
