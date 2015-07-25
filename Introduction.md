@@ -2,7 +2,7 @@ Welcome to trsst.
 
 The first non-ephemeral, secure, encrypted, distributed, social platform - the last social platform you will probably ever need!
 
-You can all the technical goodness at the [whitepaper here.](http://www.trsst.com/paper/
+You can all the technical goodness at the [whitepaper here](http://www.trsst.com/paper/).
 
 (Ripped from whitepaper - will probably need rewrite with more user-friendly terminology, pictures/diagrams? and a simple explanation on how it differs and is superior to other social network models and why - privacy, security, anonymity, resilience, etc and why they should and can start using trsst before their other friends and family are :) )
 
