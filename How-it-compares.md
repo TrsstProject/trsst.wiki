@@ -1,14 +1,16 @@
+(should be a table) 
 "Big Guys"
-Google+
-Facebook
-Twitter
-Instagram
-Tumblr
+- Google+
+- Facebook
+- Twitter
+- Instagram
+- Tumblr
 
 "Alternatives"
-Friendica
-Quitter
-GNU Social
-Diaspora
-Minds
+- Friendica
+- Quitter
+- GNU Social
+- Diaspora
+- Minds
+- Pump.io
 
