@@ -1,19 +1,17 @@
-(should be a table wikipedia-style) 
+| "Big Guys" |
+|---|
+| Google+ |
+| Facebook |
+|  Twitter |
+|  Instagram |
+|  Tumblr |
 
-"Big Guys"
 
-- Google+
-- Facebook
-- Twitter
-- Instagram
-- Tumblr
-
-"Alternatives"
-
-- Friendica
-- Quitter
-- GNU Social
-- Diaspora
-- Minds
-- Pump.io
-
+| "Alternatives" |
+|---|
+| Friendica |
+| Quitter |
+|  GNU Social |
+|  Diaspora |
+|  Minds |
+|  Pump.io |
